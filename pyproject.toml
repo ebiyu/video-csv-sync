@@ -1,0 +1,14 @@
+[project]
+name = "video-csv-sync"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "exifread>=3.5.1",
+    "matplotlib>=3.9.4",
+    "opencv-python>=4.12.0.88",
+    "pandas>=2.3.2",
+    "pillow>=11.3.0",
+    "pymediainfo>=7.0.1",
+]
